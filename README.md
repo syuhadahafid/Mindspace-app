@@ -7,7 +7,7 @@
 
 | No. | Full Name | Matric Number | Assigned Role |
 |---|---|---|---|
-| 1 | [Member 1] | [Matric Number] | Introduction & Research |
+| 1 | [Husna Humaira Binti Noor Ahmad] | [2328982] | Introduction & Research |
 | 2 | [Member 2] | [Matric Number] | Features & Technical Design |
 | 3 | [Member 3] | [Matric Number] | System Design & Documentation |
 
