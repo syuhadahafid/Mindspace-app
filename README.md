@@ -25,11 +25,22 @@ MindSpace: A Student Mental Wellness and Daily Habit Tracking Application.
 
 ## 5. Target Users
 
-(To be completed)
+This system is mostly aims for university students who may have experiencing academic pressure, stress and emotional challenges. The MindSpace are providing student a platform to help them in monitoring their mood, feeling and develop a positive habits.
 
 ## 6. Features & Functionalities
 
-(To be completed)
+There are 6 main feature in this application to monitoring users emotional well-being:
+
+1. User Authentication (Log in page)
+   ...
+3. Daily Mood Tracker
+   ...
+5. Good Habit Activities
+   ...
+7. Mood History and Progress Dashboard
+   ...
+9. Daily Reminders and Motivational Messages (Notification)
+   ...
 
 ## 7. UI Mock-up
 
@@ -45,7 +56,8 @@ MindSpace: A Student Mental Wellness and Daily Habit Tracking Application.
 
 ## 10. Flowchart / Sequence Diagram
 
-(To be completed)
+<img width="821" height="1077" alt="Flowchart INFO 4335 drawio" src="https://github.com/user-attachments/assets/211d9766-817d-4c66-8ddf-8b8a12a0bfa3" />
+
 
 ## 11. References
 
