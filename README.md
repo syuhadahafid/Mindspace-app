@@ -8,8 +8,8 @@
 | No. | Full Name | Matric Number | Assigned Role |
 |---|---|---|---|
 | 1 | [Husna Humaira Binti Noor Ahmad] | [2328982] | Introduction & Research |
-| 2 | [Member 2] | [Matric Number] | Features & Technical Design |
-| 3 | [Member 3] | [Matric Number] | System Design & Documentation |
+| 2 | [Danishah Nur binti Md Kamal] | [2314254] | Features & Technical Design |
+| 3 | [Nur Syuhada binti Abd Hafid] | [2312690] | System Design & Documentation |
 
 ## 2. Project Title
 
