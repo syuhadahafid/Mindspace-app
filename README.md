@@ -56,8 +56,11 @@ There are 6 main feature in this application to monitoring users emotional well-
 
 ## 10. Flowchart / Sequence Diagram
 
+Figure below are the flowchart of the MindSpace application: 
 <img width="821" height="1077" alt="Flowchart INFO 4335 drawio" src="https://github.com/user-attachments/assets/211d9766-817d-4c66-8ddf-8b8a12a0bfa3" />
 
+Figure below are the sequence diagram of the MindSpace application:
+...
 
 ## 11. References
 
