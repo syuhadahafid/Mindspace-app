@@ -17,7 +17,13 @@ MindSpace: A Student Mental Wellness and Daily Habit Tracking Application.
 
 ## 3. Introduction
 
-(To be completed)
+University life can be busy and stressful. Many students face heavy assignments, exams, deadlines, and emotional challenges every day. With so much going on, it is easy for them to ignore how they feel and forget to take care of their mental health.
+
+**MindSpace** is a simple application made to help university students look after their mental wellness and build good daily habits. It gives students a private and easy place to check in with their feelings, stay aware of their emotions, and see how they are doing over time.
+
+Using MindSpace, students can create an account and log in safely to keep their records private. Inside the app, they can record their daily mood with short notes, choose good habit and self-care activities, and view their mood history on a clear progress dashboard. The app also sends daily reminders and motivational messages to help students stay on track and remember to care for themselves.
+
+By turning small daily actions into a simple routine, MindSpace aims to help students understand their feelings better, manage stress, and build healthy habits that support them throughout their studies.
 
 ## 4. Objectives
 
