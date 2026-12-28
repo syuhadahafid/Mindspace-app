@@ -59,7 +59,29 @@ This feature is to remind users to encourage a consistent mood tracking and self
 
 ## 7. UI Mock-up
 
-(To be completed - Minimum 5 key screens)
+**1. Login/ Register Page**
+
+(to be completed)
+
+**2. Home Dashboard Page**
+
+(to be completed)
+
+**3. Mood Tracker Page**
+
+(to be completed)
+
+**4. Stress Monitor Page**
+
+(to be completed)
+
+**5. Habit Tracker Page**
+
+(to be completed)
+
+**6. Login/ Register Page**
+
+(to be completed)
 
 ## 8. Architecture / Technical Design
 
