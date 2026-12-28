@@ -32,15 +32,15 @@ This system is mostly aims for university students who may have experiencing aca
 There are 6 main feature in this application to monitoring users emotional well-being:
 
 1. User Authentication (Log in page)
-   ...
+   
 3. Daily Mood Tracker
-   ...
+   
 5. Good Habit Activities
-   ...
+   
 7. Mood History and Progress Dashboard
-   ...
+   
 9. Daily Reminders and Motivational Messages (Notification)
-   ...
+   
 
 ## 7. UI Mock-up
 
