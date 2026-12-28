@@ -68,7 +68,8 @@ This feature is to remind users to encourage a consistent mood tracking and self
 MindSpase will use a three-layer architecture consisting of the Presentation Layer, Application Logic Layer and Data Layer. The application will be developed using Flutter and Dart, while Firebase will be used for user authentication and data storage.
 
 Figure 8.1: Proposed System Architecture of MindSpace
-----
+
+<img width="1000" alt="MindSpace System Architecture" src="PASTE_YOUR_IMAGE_URL_HERE" />
 
 The three layers are: 
 
