@@ -278,4 +278,14 @@ The figure below is the sequence diagram of the MindSpace application:
 
 ## 11. References
 
-(To be completed)
+## 9. References
+
+1. Musa, R., Bakar, N., & Zahrin, Z. I. (2025). *Factors contributing to stress among public university students in Malaysia: An empirical study.* Universiti Utara Malaysia. https://doi.org/10.32890/pr2025.7.7
+
+2. Omar Ali, S. R. (2022). *Stressors and psychological well-being among students in a public university in Malaysia.* Voice of Academia. https://doi.org/10.24191/VoA.v18i2.11619
+
+3. Flutter. (n.d.). *Firebase.* Flutter Documentation. https://docs.flutter.dev/data-and-backend/firebase
+
+4. Firebase. (n.d.). *Get started with Firebase Authentication on Flutter.* https://firebase.google.com/docs/auth/flutter/start
+
+5. Flutter. (n.d.). *Persist data with Cloud Firestore.* Flutter Documentation. https://docs.flutter.dev/cookbook/persistence/firestore
