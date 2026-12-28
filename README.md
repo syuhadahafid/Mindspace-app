@@ -41,19 +41,19 @@ This system is mostly aims for university students who may have experiencing aca
 
 There are 6 main feature in this application to monitoring users emotional well-being:
 
-1. User Authentication (Log in page)
+**1. User Authentication (Log in page)**<br>
 This feature allowing users to create a personal account and securely access the MindSpace application. New users can register using their email address and password while existing users can log in to access their accounts. Users can also reset their passwords and log out when theiy have finished using the application.
    
-2. Daily Mood Tracker
+**2. Daily Mood Tracker**<br>
 This page will allow users to record their emotional state everyday. Users can select their mood at real time from multiple option like happy, calm, sad, anxious or stressed. The can also adjust the intensity of their mood and provide a little short explanation or description to express their feeling.
    
-3. Good Habit Activities
+**3. Good Habit Activities**<br>
 This feature is for users to view multiple activity to encourage them to relax and practice a healthy self-care activity. For example, breathing exercises, relaxation activity and others. Users can browse the available activities and select their preferred activities and mark them as completed after finishing.
    
-4. Mood History and Progress Dashboard
+**4. Mood History and Progress Dashboard**<br>
 This page is for users to review their previous mood record and monitor their emotional patterns over time. It will display visual charts and summaries which will allow using to identify their patterns from recorded mood and observe changes in their emotional well-being.
    
-5. Daily Reminders and Motivational Messages (Notification)
+**5. Daily Reminders and Motivational Messages (Notification)**<br>
 This feature is to remind users to encourage a consistent mood tracking and self-care practices. User can receive notification reminding them to record their mood or complete self-care activities. Users can also receive motivational message to encourage positive thinking and to prioritise their wel-being.
    
 
@@ -63,7 +63,60 @@ This feature is to remind users to encourage a consistent mood tracking and self
 
 ## 8. Architecture / Technical Design
 
-(To be completed)
+### 8.1 System Architecture
+
+MindSpase will use a three-layer architecture consisting of the Presentation Layer, Application Logic Layer and Data Layer. The application will be developed using Flutter and Dart, while Firebase will be used for user authentication and data storage.
+
+Figure 8.1: Proposed System Architecture of MindSpace
+----
+
+The three layers are: 
+
+**1. Presentation Layer**<br>
+Handles the user interface, including the Welcome and Login, Home Dashboard, Mood Tracker, Stress Monitor, Habit Tracker, Recommended Activities, Profile and Settings screens.
+
+**2. Application Logic Layer**<br>
+Handles the main application functions, including user authentication, mood and stress management, habit tracking, activity recommendations and progress calculation. Flutter's setState() method will be used for basic state management.
+
+**3. Data Layer**<br>
+Uses Firebase Authentication to manage user accounts and Cloud Firestore to store user profiles, mood records, stress records and habit progress.
+
+### 8.2 Widget/ Component Structure
+
+The application will be organized into separate Flutter screens and reusable widgets to make development and maintenance easier.
+
+The main component include:
+- **Welcome and Login**: Handles user registration and login
+- **Home Dashboard**: Displays daily wellness summaries.
+- **Mood Tracker**: Allows users to record their daily emotions
+- **Stress Monitor**: Allows users to record their stress levels
+- **Habit Tracker**: Tracks daily healthy habits and provides wellness activity suggestions
+- **Profile and Settings**: Allows users to manage their personal information and settings
+
+### 8.3 State Management
+
+MindSpace will use Flutter's built-in setState() method to manage basic application states. It will update the user interface when users select their moods, adjust stress levels, complete daily habits or update their profile information.
+
+### 8.4 Database and Backend Services
+
+Firebase will be used as the backend platform for MindSpace. Each user's records will be associated with their unique user ID to help protect personal information. The application will integrate two Firebase services:<br>
+- **Firebase Authentication**: Manages user registration, login and logout
+- **Cloud Firestone**: Stores user profiles, mood records, stress levels and daily habit progress
+
+### 8.5 External Packages and Development Tools
+
+The following technologies and tools will support the development of MindSpace:
+
+| Technology / Tool | Purpose |
+|---|---|
+| Flutter | Mobile application framework |
+| Dart | Programming language |
+| Firebase Authentication | User authentication |
+| Cloud Firestore | Database storage |
+| fl_chart | Displays mood and stress charts |
+| flutter_local_notifications | Provides daily reminders |
+| Figma | UI/UX design and prototyping |
+| GitHub | Source code management and collaboration |
 
 ## 9. Data Model
 
