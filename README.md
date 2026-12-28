@@ -35,21 +35,26 @@ The main objectives of this project are:
 
 ## 5. Target Users
 
-This system is mostly aims for university students who may have experiencing academic pressure, stress and emotional challenges. The MindSpace are providing student a platform to help them in monitoring their mood, feeling and develop a positive habits.
+This system is mostly aims for university students who may have experiencing academic pressure, stress and emotional challenges. The MindSpace are providing student a platform to help them in monitoring their mood, feeling and develop a positive habits. Through this application, student can record their daily moods, explore various activities and review their emotional patterns through moos history page. This is to encourage students to become more aware of their emotions, manage everyday stress while balancing their academic and personal responsibilities.
 
 ## 6. Features & Functionalities
 
 There are 6 main feature in this application to monitoring users emotional well-being:
 
 1. User Authentication (Log in page)
+This feature allowing users to create a personal account and securely access the MindSpace application. New users can register using their email address and password while existing users can log in to access their accounts. Users can also reset their passwords and log out when theiy have finished using the application.
    
-3. Daily Mood Tracker
+2. Daily Mood Tracker
+This page will allow users to record their emotional state everyday. Users can select their mood at real time from multiple option like happy, calm, sad, anxious or stressed. The can also adjust the intensity of their mood and provide a little short explanation or description to express their feeling.
    
-5. Good Habit Activities
+3. Good Habit Activities
+This feature is for users to view multiple activity to encourage them to relax and practice a healthy self-care activity. For example, breathing exercises, relaxation activity and others. Users can browse the available activities and select their preferred activities and mark them as completed after finishing.
    
-7. Mood History and Progress Dashboard
+4. Mood History and Progress Dashboard
+This page is for users to review their previous mood record and monitor their emotional patterns over time. It will display visual charts and summaries which will allow using to identify their patterns from recorded mood and observe changes in their emotional well-being.
    
-9. Daily Reminders and Motivational Messages (Notification)
+5. Daily Reminders and Motivational Messages (Notification)
+This feature is to remind users to encourage a consistent mood tracking and self-care practices. User can receive notification reminding them to record their mood or complete self-care activities. Users can also receive motivational message to encourage positive thinking and to prioritise their wel-being.
    
 
 ## 7. UI Mock-up
@@ -214,7 +219,8 @@ The figure below is the flowchart of the MindSpace application:
 <img width="821" height="1077" alt="Flowchart INFO 4335 drawio" src="https://github.com/user-attachments/assets/211d9766-817d-4c66-8ddf-8b8a12a0bfa3" />
 
 The figure below is the sequence diagram of the MindSpace application:
-...
+<img width="736" height="1073" alt="sequence diagram drawio" src="https://github.com/user-attachments/assets/9dcfeaa0-6265-4b73-9eb0-d8ec4d387be4" />
+
 
 ## 11. References
 
