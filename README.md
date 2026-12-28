@@ -54,9 +54,9 @@ There are 6 main feature in this application to monitoring users emotional well-
 
 <img width="3824" height="2980" alt="ERD" src="https://github.com/user-attachments/assets/53513b61-3309-459e-851b-bb277adfaec2" />
 
-## Data Dictionary
+## 9.1 Data Dictionary
 
-This data dictionary documents every table and column in the Emotional Well-Being Monitoring Application database. Data types follow the generic SQL/MySQL-style types defined in the ERD (lengths and precision such as `VARCHAR(n)` or `DECIMAL(p,s)` can be configured during implementation).
+This data dictionary documents every table and column in the A Student Mental Wellness and Daily Habit Tracking Application database. Data types follow the generic SQL/MySQL-style types defined in the ERD (lengths and precision such as `VARCHAR(n)` or `DECIMAL(p,s)` can be configured during implementation).
 
 > **Key Legend:** **PK** = Primary Key · **FK** = Foreign Key · **UK** = Unique Key
 
