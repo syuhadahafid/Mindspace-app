@@ -7,9 +7,9 @@
 
 | No. | Full Name | Matric Number | Assigned Role |
 |---|---|---|---|
-| 1 | [Husna Humaira Binti Noor Ahmad] | [2328982] | Introduction & Research |
-| 2 | [Danishah Nur binti Md Kamal] | [2314254] | Features & Technical Design |
-| 3 | [Nur Syuhada binti Abd Hafid] | [2312690] | System Design & Documentation |
+| 1 | Husna Humaira Binti Noor Ahmad | 2328982 | Introduction & Research |
+| 2 | Danishah Nur binti Md Kamal | 2314254 | Features & Technical Design |
+| 3 | Nur Syuhada binti Abd Hafid | 2312690 | System Design & Documentation |
 
 ## 2. Project Title
 
@@ -54,7 +54,7 @@ There are 6 main feature in this application to monitoring users emotional well-
 
 <img width="3824" height="2980" alt="ERD" src="https://github.com/user-attachments/assets/53513b61-3309-459e-851b-bb277adfaec2" />
 
-## 9.1 Data Dictionary
+### 9.1 Data Dictionary
 
 This data dictionary documents every table and column in the A Student Mental Wellness and Daily Habit Tracking Application database. Data types follow the generic SQL/MySQL-style types defined in the ERD (lengths and precision such as `VARCHAR(n)` or `DECIMAL(p,s)` can be configured during implementation).
 
