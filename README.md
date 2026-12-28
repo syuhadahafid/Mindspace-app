@@ -27,7 +27,11 @@ By turning small daily actions into a simple routine, MindSpace aims to help stu
 
 ## 4. Objectives
 
-(To be completed)
+The main objectives of this project are:
+1. To provide university students with a safe and private space to record their daily moods and feelings.
+2. To help students build positive routines through simple good habit and self-care activities.
+3. To allow students to review their mood history and track their progress over time on a clear dashboard.
+4. To encourage students to stay consistent in caring for their mental well-being with daily reminders and motivational messages.
 
 ## 5. Target Users
 
