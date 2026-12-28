@@ -58,7 +58,7 @@ There are 6 main feature in this application to monitoring users emotional well-
 
 ## 9. Data Model
 
-The figure below is the Entity Relationship Diagram for this application.
+The figure below is the Entity Relationship Diagram for MindSpace application:
 <img width="3824" height="2980" alt="ERD" src="https://github.com/user-attachments/assets/53513b61-3309-459e-851b-bb277adfaec2" />
 
 ### 9.1 Data Dictionary
@@ -206,10 +206,10 @@ Logs daily reminders and motivational messages sent to users along with read sta
 | `is_read` | `BOOLEAN` | Indicates whether the user has read the notification. |
 ## 10. Flowchart / Sequence Diagram
 
-Figure below are the flowchart of the MindSpace application: 
+The figure below is the flowchart of the MindSpace application: 
 <img width="821" height="1077" alt="Flowchart INFO 4335 drawio" src="https://github.com/user-attachments/assets/211d9766-817d-4c66-8ddf-8b8a12a0bfa3" />
 
-Figure below are the sequence diagram of the MindSpace application:
+The figure below is the sequence diagram of the MindSpace application:
 ...
 
 ## 11. References
