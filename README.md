@@ -59,9 +59,11 @@ This feature is to remind users to encourage a consistent mood tracking and self
 
 ## 7. UI Mock-up
 
-**1. Login/ Register Page**
+**1. Login/Register Page**
 
-(to be completed)
+<img width="412" height="917" alt="Login" src="https://github.com/user-attachments/assets/486cd6ed-4773-44a2-8793-1549934a918d" /> <img width="412" height="917" alt="Register" src="https://github.com/user-attachments/assets/913652d9-7f96-4641-a4e3-bd0f0fce392c" />
+
+
 
 **2. Home Dashboard Page**
 
@@ -79,7 +81,7 @@ This feature is to remind users to encourage a consistent mood tracking and self
 
 (to be completed)
 
-**6. Login/ Register Page**
+**6. Profile/Settings Page**
 
 (to be completed)
 
