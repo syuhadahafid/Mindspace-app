@@ -93,7 +93,7 @@ MindSpase will use a three-layer architecture consisting of the Presentation Lay
 
 Figure 8.1: Proposed System Architecture of MindSpace
 
-<img width="1536" height="1024" alt="mindspace-architecture" src="https://github.com/user-attachments/assets/859d7397-883c-4d04-9138-30f815cdccdb" />
+<img width="1536" height="1024" alt="Architecture Diagram" src="https://github.com/user-attachments/assets/c765dc87-274f-4bc9-ba63-54d4542a94b2" />
 
 The three layers are: 
 
