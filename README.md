@@ -28,11 +28,11 @@ By turning small daily actions into a simple routine, MindSpace aims to help stu
 ## 4. Objectives
 
 The main objectives of this project are:
-1. To provide university students with a safe and private space to record their daily moods and feelings.
-2. To help students build positive routines through simple good habit and self-care activities.
-3. To allow students to review their mood history and track their progress over time on a clear dashboard.
-4. To encourage students to stay consistent in caring for their mental well-being with daily reminders and motivational messages.
-
+1. **To design and develop** a mobile application called MindSpace using Flutter and Firebase that gives university students a safe and private account system to manage their mental wellness records.
+2. **To enable daily mood and stress tracking** so students can record their emotions, mood intensity, stress levels, and short notes in real time.
+3. **To encourage healthy daily routines** by offering good habit and self-care activities that students can browse, select, and mark as completed.
+4. **To help students understand their emotional patterns** by displaying mood and stress history through clear visual charts and progress summaries on a dashboard.
+5. **To support consistent self-care habits** by sending daily reminders and motivational messages that encourage students to check in with their feelings and stay on track.
 ## 5. Target Users
 
 This system is mostly aims for university students who may have experiencing academic pressure, stress and emotional challenges. The MindSpace are providing student a platform to help them in monitoring their mood, feeling and develop a positive habits. Through this application, student can record their daily moods, explore various activities and review their emotional patterns through moos history page. This is to encourage students to become more aware of their emotions, manage everyday stress while balancing their academic and personal responsibilities.
