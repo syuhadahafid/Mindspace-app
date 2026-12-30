@@ -59,29 +59,36 @@ This feature is to remind users to encourage a consistent mood tracking and self
 
 ## 7. UI Mock-up
 
+Here the link for Figma: https://www.figma.com/design/sDj0txeK7NDgVjkLb4zWrc/MindSpace-Prototype?node-id=1047-383&t=wpIDE9ozwGpdOXMk-1
+
 **1. Login/Register Page**
 
-<img width="412" height="917" alt="Login" src="https://github.com/user-attachments/assets/486cd6ed-4773-44a2-8793-1549934a918d" /> <img width="412" height="917" alt="Register" src="https://github.com/user-attachments/assets/913652d9-7f96-4641-a4e3-bd0f0fce392c" />
+<img width="312" height="717" alt="Login" src="https://github.com/user-attachments/assets/486cd6ed-4773-44a2-8793-1549934a918d" /> <img width="312" height="717" alt="Register" src="https://github.com/user-attachments/assets/913652d9-7f96-4641-a4e3-bd0f0fce392c" />
+
 
 **2. Home Dashboard Page**
 
-<img width="412" height="914" alt="Dashboard" src="https://github.com/user-attachments/assets/8254ed17-e1c9-4bdb-959d-5f957d26a610" />
+<img width="312" height="717" alt="Dashboard" src="https://github.com/user-attachments/assets/8254ed17-e1c9-4bdb-959d-5f957d26a610" />
+
 
 **3. Mood Tracker Page**
 
-(to be completed)
+<img width="312" height="717" alt="Mood Tracker" src="https://github.com/user-attachments/assets/14c5e452-1977-4436-82a3-1955356b1660" />
+
 
 **4. Stress Monitor Page**
 
-(to be completed)
+<img width="312" height="717" alt="Stress-Level Tracker" src="https://github.com/user-attachments/assets/18dc9064-f24a-4299-a078-d9672d11debf" />
+
 
 **5. Habit Tracker Page**
 
-(to be completed)
+<img width="312" height="717" alt="Habit Tracker" src="https://github.com/user-attachments/assets/fe4028b0-22f3-478f-8934-03df11ce9171" />
+
 
 **6. Profile/Settings Page**
 
-(to be completed)
+<img width="312" height="717" alt="Settings" src="https://github.com/user-attachments/assets/6beb0ebe-9c92-4082-8182-4124a7883aed" />
 
 ## 8. Architecture / Technical Design
 
@@ -91,7 +98,7 @@ MindSpase will use a three-layer architecture consisting of the Presentation Lay
 
 Figure 8.1: Proposed System Architecture of MindSpace
 
-<img width="1000" alt="MindSpace System Architecture" src="mindspace-architecture.png" />
+<img width="1536" height="1024" alt="mindspace-architecture" src="https://github.com/user-attachments/assets/859d7397-883c-4d04-9138-30f815cdccdb" />
 
 The three layers are: 
 
