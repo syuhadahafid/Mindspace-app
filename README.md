@@ -63,32 +63,27 @@ Here the link for Figma: https://www.figma.com/design/sDj0txeK7NDgVjkLb4zWrc/Min
 
 **1. Login/Register Page**
 
-<img width="312" height="717" alt="Login" src="https://github.com/user-attachments/assets/486cd6ed-4773-44a2-8793-1549934a918d" /> <img width="312" height="717" alt="Register" src="https://github.com/user-attachments/assets/913652d9-7f96-4641-a4e3-bd0f0fce392c" />
-
+<img width="312" height="717" alt="Login" src="https://github.com/user-attachments/assets/486cd6ed-4773-44a2-8793-1549934a918d" /> <img width="312" height="717" alt="Register" src="https://github.com/user-attachments/assets/913652d9-7f96-4641-a4e3-bd0f0fce392c" /><br>
 
 **2. Home Dashboard Page**
 
-<img width="312" height="717" alt="Dashboard" src="https://github.com/user-attachments/assets/8254ed17-e1c9-4bdb-959d-5f957d26a610" />
-
+<img width="312" height="717" alt="Dashboard" src="https://github.com/user-attachments/assets/8254ed17-e1c9-4bdb-959d-5f957d26a610" /><br>
 
 **3. Mood Tracker Page**
 
-<img width="312" height="717" alt="Mood Tracker" src="https://github.com/user-attachments/assets/14c5e452-1977-4436-82a3-1955356b1660" />
-
+<img width="312" height="717" alt="Mood Tracker" src="https://github.com/user-attachments/assets/14c5e452-1977-4436-82a3-1955356b1660" /><br>
 
 **4. Stress Monitor Page**
 
-<img width="312" height="717" alt="Stress-Level Tracker" src="https://github.com/user-attachments/assets/18dc9064-f24a-4299-a078-d9672d11debf" />
-
+<img width="312" height="717" alt="Stress-Level Tracker" src="https://github.com/user-attachments/assets/18dc9064-f24a-4299-a078-d9672d11debf" /><br>
 
 **5. Habit Tracker Page**
 
-<img width="312" height="717" alt="Habit Tracker" src="https://github.com/user-attachments/assets/fe4028b0-22f3-478f-8934-03df11ce9171" />
-
+<img width="312" height="717" alt="Habit Tracker" src="https://github.com/user-attachments/assets/fe4028b0-22f3-478f-8934-03df11ce9171" /><br>
 
 **6. Profile/Settings Page**
 
-<img width="312" height="717" alt="Settings" src="https://github.com/user-attachments/assets/6beb0ebe-9c92-4082-8182-4124a7883aed" />
+<img width="312" height="717" alt="Settings" src="https://github.com/user-attachments/assets/6beb0ebe-9c92-4082-8182-4124a7883aed" /><br>
 
 ## 8. Architecture / Technical Design
 
