@@ -67,7 +67,8 @@ This feature is to remind users to encourage a consistent mood tracking and self
 
 **2. Home Dashboard Page**
 
-(to be completed)
+<img width="412" height="914" alt="Dashboard" src="https://github.com/user-attachments/assets/9911e99e-802a-4530-9da9-ab3ec30433d5" />
+
 
 **3. Mood Tracker Page**
 
