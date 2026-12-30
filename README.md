@@ -63,12 +63,9 @@ This feature is to remind users to encourage a consistent mood tracking and self
 
 <img width="412" height="917" alt="Login" src="https://github.com/user-attachments/assets/486cd6ed-4773-44a2-8793-1549934a918d" /> <img width="412" height="917" alt="Register" src="https://github.com/user-attachments/assets/913652d9-7f96-4641-a4e3-bd0f0fce392c" />
 
-
-
 **2. Home Dashboard Page**
 
-<img width="412" height="914" alt="Dashboard" src="https://github.com/user-attachments/assets/9911e99e-802a-4530-9da9-ab3ec30433d5" />
-
+<img width="412" height="914" alt="Dashboard" src="https://github.com/user-attachments/assets/8254ed17-e1c9-4bdb-959d-5f957d26a610" />
 
 **3. Mood Tracker Page**
 
